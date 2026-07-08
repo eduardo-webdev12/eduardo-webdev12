@@ -1,7 +1,7 @@
 <!-- Perfil README - eduardo-webdev12 -->
 
 <div align="center">
-  <img src="https://readme-typing-svg.herokuapp.com/?color=%23F7DF1E&center=true&vCenter=true&width=500&lines=Olá,+sou+Eduardo+de+Lima+Melo!;Desenvolvedor+Fullstack+JavaScript+Júnior;Apaixonado+por+Tecnologia+e+Código;Sempre+aprendendo+algo+novo!&font=Fira%20Code&size=25" alt="Typing SVG"/>
+  <img src="https://readme-typing-svg.herokuapp.com/?color=%23F7DF1E&center=true&vCenter=true&width=450&lines=Olá,+sou+Eduardo!;Desenvolvedor+Fullstack+Jr.;Apaixonado+por+Código;Sempre+aprendendo!&font=Fira%20Code&size=22" alt="Typing SVG"/>
 </div>
 
 <br>
