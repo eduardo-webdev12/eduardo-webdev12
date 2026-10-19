@@ -43,7 +43,7 @@
 ### ⚙️ [Automação de Processos](https://github.com/eduardo-webdev12/automacao-de-processos)
 > Automações com Python.
 >
-> ![Status](https://img.shields.io/badge/Status-Em%20Desenvolvimento-yellow)
+> ![Status](https://img.shields.io/badge/Status-Concluído-brightgreen)
 > ![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white)
 
 <br>
